@@ -1,6 +1,6 @@
 # Hi, I'm Vansh Dhiman
 
-I'm currently learning **Web Development, Python, and UI/UX**, with an interest in backend development.
+**Aspiring Developer | Python • Web Development • UI/UX**
 
 ### Currently Learning
 
@@ -8,7 +8,7 @@ I'm currently learning **Web Development, Python, and UI/UX**, with an interest 
 * HTML, CSS & JavaScript
 * Flask
 * Git & GitHub
-* UI/UX
+* UI/UX Design
 
 ### Completed
 
@@ -19,6 +19,6 @@ I'm currently learning **Web Development, Python, and UI/UX**, with an interest 
 * Python Projects
 * Web Applications
 * Backend Projects
-
+* UI/UX Projects
 
 📫 LinkedIn: [www.linkedin.com/in/vansh-dhiman007]

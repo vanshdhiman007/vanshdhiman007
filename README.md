@@ -18,7 +18,7 @@
 
 * Python Projects
 * Web Applications
-* Backend Projects
+* Frontend Projects
 * UI/UX Projects
 
 📫 LinkedIn: [www.linkedin.com/in/vansh-dhiman007]
